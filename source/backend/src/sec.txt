@@ -1,0 +1,2 @@
+url="mongodb+srv://Aryan:Aryan2004@cluster0.64xohuc.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+pincode ="pcsk_6BpL8j_BYqrREN3h3MHeejRbxibquhDevpsH88JiCCyPSYEou2ayZEhYv7RW6M28ccWLcC"

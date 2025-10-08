@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/db/config.ts","./src/middleware/auth.ts","./src/middleware/cors.ts","./src/middleware/upload.ts","./src/models/conversation.ts","./src/models/user.ts","./src/models/message.ts","./src/routes/user.ts"],"version":"5.8.3"}
